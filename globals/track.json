@@ -1,0 +1,13 @@
+{
+  "track": {
+    "world": "minecraft:overworld",
+    "topLeft": {
+      "x": -1000,
+      "z": -1000
+    },
+    "bottomRight": {
+      "x": 1000,
+      "z": 1000
+    }
+  }
+}

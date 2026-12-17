@@ -1,6 +1,6 @@
 package mrg.client;
 
-import mrg.gui.TraceRenderer;
+import mrg.manager.TrackManager;
 import net.fabricmc.api.ClientModInitializer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -14,6 +14,6 @@ public class ElytraRaceMapClient implements ClientModInitializer {
 	public void onInitializeClient() {
 		LOGGER.info("Hello Fabric world!");
 
-		TraceRenderer.init();
+		TrackManager.init();
 	}
 }

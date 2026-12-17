@@ -1,0 +1,14 @@
+{
+  "racers": [
+    {
+      "uuid": "player-uuid",
+      "name": "Player1",
+      "color": "#FF3333"
+    },
+    {
+      "uuid": "player-uuid",
+      "name": "Player2",
+      "color": "#3388FF"
+    }
+  ]
+}

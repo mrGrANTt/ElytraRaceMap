@@ -19,9 +19,6 @@
       "mrg.client.ElytraRaceMapClient"
     ]
   },
-  "mixins": [
-    "elytra_race_map.client.mixins.json"
-  ],
   "depends": {
     "fabricloader": ">=0.17.2",
     "minecraft": "~26.3",
